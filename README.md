@@ -20,21 +20,23 @@ The design stays intentionally small:
 
 ```bash
 uv sync
-uv run autograder tests_assignment_1 assignment_1
+git clone https://github.com/mcallara/my-project.git
+uv run autograder tests_assignment_1 my-project
 ```
+
+To grade your assignment replace `mcallara` with your GitHub username.
 
 Optional flags:
 
 ```bash
-uv run autograder tests_assignment_1 assignment_1 --max-score 100 --passing-note 100
+uv run autograder tests_assignment_1 my-project --max-score 100 --passing-note 100
 ```
 
 ## Sample assignment
 
 This repo includes:
 
-- `assignment_1/`: a sample git repository
-- `tests_assignment_1/`: a pytest suite that grades that repository
+- `tests_assignment_1/`: a pytest suite that grades the assignment 1.
 
 ## Run the project tests
 
