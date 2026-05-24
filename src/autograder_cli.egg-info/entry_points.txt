@@ -1,2 +1,2 @@
 [console_scripts]
-autograder = autograder.cli:main
+autograde = autograder.checker:main
